@@ -13,7 +13,7 @@ export default function Hero() {
         <p className="hero-bio">
           A versatile marketing and analytics professional with experience spanning campaign strategy, CRM data
           management, dashboard reporting, and business intelligence. Combining a <strong>BS in Sales &amp; Marketing</strong>{" "}
-          from Purdue University with an in-progress <strong>MBA in Marketing &amp; Information Technology</strong> from Purdue University Global.
+          from Purdue University with an in-progress <strong>MBA in Information Technology</strong> from Purdue University Global.
           Mason turns data into decisions and strategy into measurable outcomes across marketing, analytics, and
           business operations.
         </p>
