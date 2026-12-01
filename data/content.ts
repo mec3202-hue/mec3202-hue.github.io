@@ -199,7 +199,7 @@ export const education = [
     school: "Purdue University, West Lafayette, IN · Aug 2021 – May 2025",
   },
   {
-    degree: "Master of Business Administration — Marketing Concentration",
+    degree: "Master of Business Administration — Information Technology Concentration",
     school: "Purdue University Global · Jan 2026 – Dec 2027",
   },
 ];
