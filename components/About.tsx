@@ -13,7 +13,7 @@ export default function About() {
           combining the creative thinking of a marketer with the rigor of an analyst.
         </p>
         <p className="about-body">
-          Currently pursuing his <strong>MBA in Marketing</strong> at Purdue University Global, Mason is actively
+          Currently pursuing his <strong>MBA in Marketing &amp; Information Technology</strong> at Purdue University Global, Mason is actively
           seeking roles in <strong>marketing, marketing analytics, and business analytics</strong> where he can apply
           his portfolio of real-world projects from day one; whether that means building dashboards, analyzing campaign
           performance, or translating data into business decisions.
